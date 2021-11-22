@@ -1,4 +1,4 @@
-Findexer comes with REST API for easy integration into other platforms.
+Findexer comes with REST API for easy integration into other platforms. REST API is accessible on port `2021` of the machine you run Findexer on.
 
 ## Summary
 
@@ -44,7 +44,7 @@ Returns a JSON which contains the indexing progress of each network.
 
 * **HTTP Methods**: POST
 
-Executes the query and returns the results in JSON format.
+Executes the SQL `query` and returns the results in JSON format. Only `SELECT` and `DESC` queries are allowed, because this endpoint is most probably accessible to public and we don't want them to be able to `UPDATE` and `INSERT` stuff.
 
 #### Example cURL request
 
@@ -180,3 +180,17 @@ curl "http://127.0.0.1:2021/evm_tx_by_hash?network=forge&hash=0x9c71cefb4ffc6ffb
 * **HTTP Methods**: GET, POST
 
 Finds all blocks proposed by a `proposer`. The optional parameters `size` and `start` work together similar to `LIMIT` and `OFFSET` in most SQLs.
+
+---
+
+### `/top_proposers`
+
+* **Arguements**:
+
+   * `num` (optional): Number of top proposers to be returned. Default is top `10`.
+
+   * `network` (optional): Can be `mainnet`, `forge`, or `testnet`. Default network is `mainnet`. 
+
+* **HTTP Methods**: GET, POST
+
+Returns the top `num` UTXO block proposers.

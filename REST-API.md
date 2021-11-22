@@ -32,6 +32,8 @@ Returns a JSON which contains the indexing progress of each network.
 }
 ```
 
+---
+
 ### `/sql`
 
 * **Arguements**:
@@ -41,10 +43,17 @@ Returns a JSON which contains the indexing progress of each network.
 
 Executes the query and returns the results in JSON format.
 
+#### Example cURL request
+
+```
+curl --data "query=select utxo_block_height from mainnet_flat where utxo_last_commit_hash='F453B473537AF8CB9A3BD811B93A19790CD052E11953B6E0B1E522E9FC0ECA89'" "http://127.0.0.1:2021/sql"
+```
+
 #### Example response
 
 ```
-{ "response":
+{ 
+ "response":
    { "columns": [
       { "name": "utxo_block_height", "type": "long" }
    ],

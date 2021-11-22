@@ -99,3 +99,84 @@ All-in-one search is useful when you have a hash or any other data, but you don'
 * **HTTP Methods**: GET, POST
 
 Retrieves all information inside an `index` at the block height equal to parameter `height`.
+
+---
+
+### `/evm_tx_by_hash`
+
+* **Arguements**:
+
+   * `hash`: Hash of a specific EVM transaction
+
+   * `network`: Can be `forge` or `testnet`. Note that `mainnet` doesn't have EVM at the moment. 
+
+* **HTTP Methods**: GET, POST
+
+Simply finds an EVM transaction by the `hash`.
+
+#### Example cURL request
+
+```
+curl "http://127.0.0.1:2021/evm_tx_by_hash?network=forge&hash=0x9c71cefb4ffc6ffb8121dc9951de5d84e9527b1fb6cf9ab4bcb884401bb40018"
+```
+
+#### Example response
+
+```
+{
+   "response": {
+      "_id": "0x9c71cefb4ffc6ffb8121dc9951de5d84e9527b1fb6cf9ab4bcb884401bb40018",
+      "_ignored": [
+         "raw.keyword"
+      ],
+      "_index": "forge_tx",
+      "_primary_term": 1,
+      "_seq_no": 872,
+      "_source": {
+         "blockHash": "0xfab3ee14509dad7fe1a68f65cbffdfc040a3b17c9775d153cbed2dae7724140a",
+         "blockNumber": 132244,
+         "chainId": "0x20d",
+         "creates": null,
+         "from": "0x71819C78cc5c33A37460eE681ef39f98bfb4e5BA",
+         "gas": 43457,
+         "gasPrice": 10000000000,
+         "hash": "0x9c71cefb4ffc6ffb8121dc9951de5d84e9527b1fb6cf9ab4bcb884401bb40018",
+         "input": "0xb3ab15fb0000000000000000000000007dd3fd126e5d8ea01ba2188c46c53c5540a36803",
+         "nonce": 267,
+         "publicKey": "0xc130be965b95b2eb7b3437e9a6d72b6f55d758abd7b14ca384a7249a2917d2d5a6c10ce667df0f5695e23342388f9b2b516d7a986c05b81226bd0fcbffc3411e",
+         "r": "0x2d6fb00912150488a9cc202017ae2711627d3253400cd5fd1b70f44fa9afd71c",
+         "raw": "0xf88c82010b8502540be40082a9c19468a69a95858b6e2ca34ecc8c35714669ec93741880a4b3ab15fb0000000000000000000000007dd3fd126e5d8ea01ba2188c46c53c5540a3680382043da02d6fb00912150488a9cc202017ae2711627d3253400cd5fd1b70f44fa9afd71ca0087c548ac2ed491727e488ac81a59ef8b85bf7f03b5b7ea5e72cd0a218279597",
+         "s": "0x087c548ac2ed491727e488ac81a59ef8b85bf7f03b5b7ea5e72cd0a218279597",
+         "standardV": 0,
+         "timestamp": "2021-11-05T02:47:08",
+         "to": "0x68A69A95858b6E2cA34eCC8C35714669ec937418",
+         "transactionIndex": 0,
+         "v": 1085,
+         "value": 0,
+         "valueStr": "0"
+      },
+      "_type": "_doc",
+      "_version": 1,
+      "found": true
+   },
+   "version": "0.1"
+}
+```
+
+---
+
+### `/utxo_by_proposer`
+
+* **Arguements**:
+
+   * `proposer`: Proposer address as string
+
+   * `size` (optional): Number of results that will be returned. Default is `10`.
+
+   * `start` (optional): Indicates which result is the starting point of results. Default is `0`.
+
+   * `network` (optional): Can be `mainnet`, `forge`, or `testnet`. Default network is `mainnet`. 
+
+* **HTTP Methods**: GET, POST
+
+Finds all blocks proposed by a `proposer`. The optional parameters `size` and `start` work together similar to `LIMIT` and `OFFSET` in most SQLs.

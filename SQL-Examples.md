@@ -1,4 +1,16 @@
-Findora SQL CLI renders complex queries effectively. This page showcases some of the possibilities.
+Findora SQL CLI renders complex queries effectively. This page showcases some of the possibilities. You can perform queries via [REST API](https://github.com/nickyharpor/Findexer/wiki/REST-API#sql) or [SQL CLI](https://github.com/nickyharpor/Findexer/blob/master/sql_cli.py).
+
+## Overview
+
+When you fire up the SQL CLI, it shows you a list of all available tables. Tables ending in `_flat` store consensus data along with EVM block info (if available), and tables ending in `_tx` store EVM transactions data. All columns of all tables are indexed which means any query will be executed lightning fast (_Actually the underlying technology is NOT a SQL database. However, you can think it's a database, and treat it like one!_).
+
+Let's dive into some examples for a quick start:
+
+### Get an overview of consensus table structure
+
+```
+DESC forge_flat
+```
 
 ## Transactions
 

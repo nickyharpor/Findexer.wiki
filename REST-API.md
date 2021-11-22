@@ -44,7 +44,7 @@ Returns a JSON which contains the indexing progress of each network.
 
 * **HTTP Methods**: POST
 
-Executes the SQL `query` and returns the results in JSON format. Only `SELECT` and `DESC` queries are allowed, because this endpoint is most probably accessible to public and we don't want them to be able to `UPDATE` and `INSERT` stuff.
+Executes the SQL `query` and returns the results in JSON format. Only `SELECT` and `DESC` queries are allowed, because this endpoint is most probably accessible to public and we don't want them to be able to `UPDATE` and `INSERT` stuff. See [SQL examples](https://github.com/nickyharpor/Findexer/wiki/SQL-Examples) for some query ideas.
 
 #### Example cURL request
 

@@ -4,7 +4,7 @@ Findexer comes with REST API for easy integration into other platforms. REST API
 
 | Endpoint | Arguments | Methods | Description |
 | ----------- | ----------- | ----------- | ----------- |
-| `/status` | - | GET | Findexer status such as index progress |
+| [`/status`](#status) | - | GET | Findexer status such as index progress |
 | `/sql` | `query`, `network` (optional) | POST | Executes `query` and gives results as json |
 | `/aio_search` | `query`, `size` (optional), `start` (optional), `network` (optional) | GET, POST | All-in-one blockchain search that finds anything anywhere |
 | `/get_by_height` | `height`, `index` (optional), `network` (optional) | GET, POST | Retrieves the whole `index` entries at `height` |

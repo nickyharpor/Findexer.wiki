@@ -2,7 +2,7 @@ Findora SQL CLI renders complex queries effectively. This page showcases some of
 
 ## Overview
 
-When you fire up the SQL CLI, it shows you a list of all available tables. Tables ending in `_flat` store consensus data along with EVM block info (if available), and tables ending in `_tx` store EVM transactions data. All columns of all tables are indexed which means any query will be executed lightning fast. As Findexer is just an indexer, and it represents Findora's blockchain data, you can't `UPDATE` or `INSERT` data. You can only issue read-only commands i.e. `SELECT`, `DESC`, and `SHOW`.
+When you fire up the SQL CLI, it shows you a list of all available tables. Tables ending in `_flat` store consensus data along with EVM block info (if available), and tables ending in `_tx` store EVM transactions data. All columns of all tables are indexed which means any query will be executed lightning fast. As Findexer is just an indexer, and it represents Findora's blockchain data, you **CANNOT** `UPDATE` or `INSERT` data. You can only issue read-only commands i.e. `SELECT`, `DESC`, and `SHOW`.
 
 It's necessary to note that the underlying technology is **NOT** a SQL database. However, you can think it's a database, and treat it like one! The underlying technology here is Elasticsearch. Let's get started:
 

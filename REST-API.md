@@ -5,12 +5,12 @@ Findexer comes with REST API for easy integration into other platforms. REST API
 | Endpoint | Arguments | Methods | Description |
 | ----------- | ----------- | ----------- | ----------- |
 | [`/status`](#status) | - | GET | Findexer status such as index progress |
-| `/sql` | `query`, `network` (optional) | POST | Executes `query` and gives results as json |
-| `/aio_search` | `query`, `size` (optional), `start` (optional), `network` (optional) | GET, POST | All-in-one blockchain search that finds anything anywhere |
-| `/get_by_height` | `height`, `index` (optional), `network` (optional) | GET, POST | Retrieves the whole `index` entries at `height` |
-| `/evm_tx_by_hash` | `hash`, `network` | GET, POST | Finds an EVM transaction by `hash` |
-| `/utxo_by_proposer` | `proposer`, `size` (optional), `start` (optional), `network` (optional) | GET, POST | Finds all blocks proposed by `proposer` |
-| `/top_proposers` | `num` (optional), `network` (optional) | GET, POST | Finds top proposers |
+| [`/sql`](#sql) | `query`, `network` (optional) | POST | Executes `query` and gives results as json |
+| [`/aio_search`](#aio_search) | `query`, `size` (optional), `start` (optional), `network` (optional) | GET, POST | All-in-one blockchain search that finds anything anywhere |
+| [`/get_by_height`](#get_by_height) | `height`, `index` (optional), `network` (optional) | GET, POST | Retrieves the whole `index` entries at `height` |
+| [`/evm_tx_by_hash`](#evm_tx_by_hash) | `hash`, `network` | GET, POST | Finds an EVM transaction by `hash` |
+| [`/utxo_by_proposer`](#utxo_by_proposer) | `proposer`, `size` (optional), `start` (optional), `network` (optional) | GET, POST | Finds all blocks proposed by `proposer` |
+| [`/top_proposers`](#top_proposers) | `num` (optional), `network` (optional) | GET, POST | Finds top proposers |
 
 ## Documentation
 
@@ -194,3 +194,9 @@ Finds all blocks proposed by a `proposer`. The optional parameters `size` and `s
 * **HTTP Methods**: GET, POST
 
 Returns the top `num` UTXO block proposers.
+
+---
+
+## Adding more Endpoints
+
+It's pretty easy to add more endpoints to this REST API. Please check [app.py](https://github.com/nickyharpor/Findexer/blob/master/app.py) and [searcher.py](https://github.com/nickyharpor/Findexer/blob/master/searcher.py) for some clues. If Flask/Python/Elasticsearch stack isn't your thing, feel free to submit an issue requesting an endpoint you really need.

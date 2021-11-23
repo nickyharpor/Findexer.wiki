@@ -2,7 +2,7 @@
 
 ## findexer.options
 
-The first thing you should change on an old machine is the heap size. Default is 4 GB for each Elasticsearch instance. Also, there are three instances of Elasticsearch by default. You may edit [findexer.options](https://github.com/nickyharpor/Findexer/blob/master/findexer.options) and lower the heap size. For example let's set it to 512 MB:
+The first thing you should change on an old machine is the heap size. Default is 4 GB for each Elasticsearch instance. Also, there are three instances of Elasticsearch by default. You may edit [findexer.options](https://github.com/nickyharpor/Findexer/blob/master/findexer.options) and lower the heap size. It's recommended to change both `-Xms` and `-Xmx` to a same number. For example let's set it to 512 MB:
 
 ```
 -Xms512m
@@ -11,7 +11,7 @@ The first thing you should change on an old machine is the heap size. Default is
 
 ## docker-compose.yml
 
-By default, Findexer fires up three Elasticsearch docker instances. However, only one instance still works fine. You can edit [docker-compose.yml](https://github.com/nickyharpor/Findexer/blob/master/docker-compose.yml) and remove the other two instances. Needless to say, you may also add more instances.
+By default, Findexer fires up three Elasticsearch docker instances. However, only one instance still works fine. You can edit [docker-compose.yml](https://github.com/nickyharpor/Findexer/blob/master/docker-compose.yml) and remove the other two instances. Needless to say, you may also add more instances. You can also change port numbers and set different volume paths.
 
 ## conf.py
 

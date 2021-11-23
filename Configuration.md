@@ -1,4 +1,4 @@
-Findexer comes pre-configured, and you probably don't need to change anything. The configuration is suitable for a relatively modern hardware (i.e. SSD storage and min. 16 GB RAM). However, if you're up to run it on an old computer, you can still get it to work. It can work on mechanical HDDs and even less than 512 MB of RAM, but obviously it will be slower.
+**Findexer comes pre-configured, and you probably don't need to change anything.** The configuration is suitable for a relatively modern hardware (i.e. SSD storage and min. 16 GB RAM). However, if you're up to run it on an old computer, you can still get it to work. It can work on mechanical HDDs and even less than 512 MB of RAM, but obviously it will be slower.
 
 ## findexer.options
 

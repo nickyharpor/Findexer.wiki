@@ -1,0 +1,16 @@
+This page provides solutions to some common problems with Findexer. 
+
+## Disk Watermark Exceeded
+
+By default, when your hard drive is almost full (at around %80), Elasticsearch tries to move data to other nodes. In case all your nodes are dockerized and are on the same machine, this data movement has no effect at all. Actually, it just congests everything. If you see something like "disk watermark exceeded" on the logs, you have used more than %80 of your disk space. You can change the limits like this:
+
+```
+curl -XPUT 'http://localhost:9200/_cluster/settings' -H 'Content-Type: application/json' -d '{
+"transient" : {
+"cluster.routing.allocation.disk.watermark.flood_stage" : "99%",
+"cluster.routing.allocation.disk.watermark.high" : "98%",
+"cluster.routing.allocation.disk.watermark.low" : "97%"
+}
+}'
+```
+

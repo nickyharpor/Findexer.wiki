@@ -4,7 +4,7 @@ Findora SQL CLI renders complex queries effectively. This page showcases some of
 finsql
 ```
 
-Optionally, you can connect to a different host (rather than localhost) with `-h` flag, and a different port (rather than 9200) with `-p` flag. Like most other SQL CLIs, you don't specify these flags with a default installation.
+Optionally, you can connect to a different host (rather than localhost) with `-h` flag, and a different port (rather than 9200) with `-p` flag. Like most other SQL CLIs, you don't need to use these flags with a default installation.
 
 ## Overview
 

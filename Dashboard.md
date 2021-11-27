@@ -8,8 +8,8 @@ You can manage indices and analyze the blockchain data in real-time with the das
 
 ## Moving average of max. gas price in a specified period of time
 
-![kibana-1](https://github.com/nickyharpor/Findexer/raw/master/images/Screenshot_2.jpg)
+![kibana-2](https://github.com/nickyharpor/Findexer/raw/master/images/Screenshot_2.jpg)
 
 ## Top UTXO validators in a specified period of time
 
-![kibana-1](https://github.com/nickyharpor/Findexer/raw/master/images/Screenshot_3.jpg)
+![kibana-3](https://github.com/nickyharpor/Findexer/raw/master/images/Screenshot_3.jpg)

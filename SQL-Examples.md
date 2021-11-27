@@ -1,4 +1,10 @@
-Findora SQL CLI renders complex queries effectively. This page showcases some of the possibilities. You can perform queries via [REST API](https://github.com/nickyharpor/Findexer/wiki/REST-API#sql) or [SQL CLI](https://github.com/nickyharpor/Findexer/blob/master/sql_cli.py).
+Findora SQL CLI renders complex queries effectively. This page showcases some of the possibilities. You can perform queries via [REST API](https://github.com/nickyharpor/Findexer/wiki/REST-API#sql) or [SQL CLI](https://github.com/nickyharpor/Findexer/blob/master/sql_cli.py). To run SQL CLI, simply issue this command:
+
+```
+finsql
+```
+
+Optionally, you can connect to a different host (rather than localhost) with `-h` flag, and a different port (rather than 9200) with `-p` flag. Like most other SQL CLIs, you don't specify these flags with a default installation.
 
 ## Overview
 

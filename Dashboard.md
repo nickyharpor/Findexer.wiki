@@ -1,0 +1,1 @@
+Findexer comes with a web-based dashboard. You can access in locally on post 5601 by default.

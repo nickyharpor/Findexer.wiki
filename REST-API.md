@@ -1,4 +1,4 @@
-Findexer comes with REST API for easy integration into other platforms. REST API is accessible on port 2021 of the machine you run Findexer on. It's publicly accessibe by default on http://YOUR_PUBLIC_IP:2021.
+Findexer comes with REST API for easy integration into other platforms. REST API is accessible on port 2021 of the machine you run Findexer on. It's publicly accessibe by default on `http://<YOUR_PUBLIC_IP>:2021`.
 
 ## Summary
 

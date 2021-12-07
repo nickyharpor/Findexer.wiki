@@ -15,10 +15,10 @@ Don't forget to replace `<network>` in the above command. For example, if testne
 It's very easy to completely remove Findexer from your system. It will remove all indices and docker images. Simply go to Findexer directory and execute:
 
 ```
-sh remove.sh
+source remove.sh
 ```
 
-You can install and run it again later just by issuing `sh run.sh`.
+You can install and run it again later just by issuing `source run.sh`.
 
 ## Disk Watermark Exceeded
 

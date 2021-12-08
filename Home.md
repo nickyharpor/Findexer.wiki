@@ -2,4 +2,4 @@ Welcome to the Findexer wiki! Here you can learn more about this project and wal
 
 You may also like to watch this demo video:
 
-[![Findexer Demo](https://i.postimg.cc/qv0tdzK1/Findexer.jpg)](https://d.tube/#!/v/n1ckyharp0r/QmbXHkkyEftwpdMm1zrhHFWMwPWDXUhXu1G6ofhPggibWV)
+[![Findexer Demo](https://i.postimg.cc/tJP77cnd/Findexer.jpg)](https://vimeo.com/654640604)
